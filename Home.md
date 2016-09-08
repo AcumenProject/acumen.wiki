@@ -1,7 +1,7 @@
 Looking for a great digital content delivery system that's easy to use, and that won't lose your stuff?  You found it.
 Check out the [[About | About-Acumen]] page for more overview.
 
-Acumen is composed of 3 major parts (not counting the database the software maintains):
+Acumen is composed of 3 major parts (not counting the [database](https://github.com/AcumenProject/acumen/blob/b01194e1f8d9b77c599472897be63c8d872865d8/inc/database/mysql.sql) the software maintains):
 
 1) The [indexer](https://github.com/AcumenProject/acumen-indexer) (written in Java) that crawls the web directories to find out what's there, and updates or enters info into the mariadb/mysql database. We install this in /home/acumen in our SUSE system.
 

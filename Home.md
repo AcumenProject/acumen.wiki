@@ -2,8 +2,14 @@ Looking for a great digital content delivery system that's easy to use, and that
 Check out the [[About | About-Acumen]] page for more overview.
 
 Acumen is composed of 3 major parts (not counting the database the software maintains):
-1) The indexer (written in Java) that crawls the web directories to find out what's there, and updates or enters info into the mariadb/mysql database
-2) The SOLR component (written in Java), which pulls the data out of the database and transforms it into an indexed form it can use for swift retrieval
-3) The web access component (written in JavaScript, using Angular), which extracts from the database, refers to the SOLR index, and uses the XSL information to provide the display.
+
+1) The [indexer | https://github.com/AcumenProject/acumen-indexer] (written in Java) that crawls the web directories to find out what's there, and updates or enters info into the mariadb/mysql database
+
+2) The [SOLR | https://github.com/AcumenProject/acumen-solr] component (written in Java), which pulls the data out of the database and transforms it into an indexed form it can use for swift retrieval
+
+3) The [web access component | https://github.com/AcumenProject/acumen-ui] (written in JavaScript, using Angular), which extracts from the database, refers to the SOLR index, and uses the [XSL information | https://github.com/AcumenProject/acumen-xsl] to provide the display.
+
+
+There's also a back-end [API | https://github.com/AcumenProject/acumen-api ] which can come in handy... but that's just icing on the cake.
 
 

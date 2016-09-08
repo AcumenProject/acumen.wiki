@@ -3,7 +3,7 @@ Check out the [[About | About-Acumen]] page for more overview.
 
 Acumen is composed of 3 major parts (not counting the database the software maintains):
 
-1) The [indexer | https://github.com/AcumenProject/acumen-indexer] (written in Java) that crawls the web directories to find out what's there, and updates or enters info into the mariadb/mysql database
+1) The [indexer https://github.com/AcumenProject/acumen-indexer] (written in Java) that crawls the web directories to find out what's there, and updates or enters info into the mariadb/mysql database
 
 2) The [SOLR | https://github.com/AcumenProject/acumen-solr] component (written in Java), which pulls the data out of the database and transforms it into an indexed form it can use for swift retrieval
 
